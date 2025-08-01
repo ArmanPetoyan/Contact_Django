@@ -1,0 +1,44 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact</title>
+  <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body> 
+  <header>
+    <h1>Contact</h1>
+    <nav class="navbar">
+      <!-- Add your navigation links here -->
+    </nav>
+  </header>
+
+  <main>
+    <form method="post">
+      {% csrf_token %}
+      <p>
+        <input type="text" name="name" placeholder="Name" required>
+      </p>
+      <p>
+        <input type="text" name="phone" placeholder="Phone" required>
+      </p>
+      <p>
+        <input type="email" name="email" placeholder="Email" required>
+      </p>
+      <p>
+        <input type="text" name="subject" placeholder="Subject" required>
+      </p>
+      <button type="submit">Send</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 Rent a Car. All Rights Reserved.</p>
+  </footer>
+
+  <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>
